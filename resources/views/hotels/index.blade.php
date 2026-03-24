@@ -17,7 +17,7 @@
                     src="{{ $imagePath }}" 
                     alt="Image of {{ $hotel->name }}" 
                     class="w-full h-48 object-cover"
-                    onerror="this.src='{{ asset('images/hotels/default.png') }}';"
+                    onerror="this.src='{{ asset('images/hotels/21.png') }}';"
                 >
 
                 {{-- Content --}}
